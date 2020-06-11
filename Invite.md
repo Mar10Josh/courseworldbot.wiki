@@ -1,1 +1,1 @@
-[Invite](https://discordapp.com/oauth2/authorize?&client_id=720171294880170024&scope=bot&permissions=8)and have fun with the bot!
+[Invite](https://discordapp.com/oauth2/authorize?&client_id=720171294880170024&scope=bot&permissions=8) and have fun with the bot!
